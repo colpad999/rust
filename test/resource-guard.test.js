@@ -27,6 +27,7 @@ test("ResourceGuard rejects queued work after close", async () => {
   const first = guard.run(() => new Promise((resolve) => { release = resolve; }));
   const second = guard.run(() => "should not run");
 
+  await Promise.resolve();
   guard.close();
   release();
   await first;
