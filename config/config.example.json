@@ -1,0 +1,16 @@
+{
+  "runtime": {
+    "maxConcurrentTasks": 3,
+    "pluginDirectory": "./plugins",
+    "loadPluginsAtStartup": true
+  },
+  "memory": {
+    "targetRssMiB": 512,
+    "warningRssMiB": 420,
+    "checkIntervalMs": 30000
+  },
+  "whatsapp": {
+    "adapter": "baileys",
+    "authDirectory": "./sessions"
+  }
+}
