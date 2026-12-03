@@ -1,0 +1,20 @@
+{
+  "name": "colpad-rust-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Memory-conscious hybrid Rust and JavaScript WhatsApp bot foundation",
+  "main": "src/index.js",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "build:native": "napi build --manifest-path native/Cargo.toml --platform --release",
+    "check": "node --check src/index.js && node --check src/runtime/plugin-loader.js && node --check src/runtime/resource-guard.js"
+  },
+  "devDependencies": {
+    "@napi-rs/cli": "^2.18.4"
+  }
+}
