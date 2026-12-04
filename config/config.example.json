@@ -11,6 +11,12 @@
   },
   "whatsapp": {
     "adapter": "baileys",
-    "authDirectory": "./sessions"
+    "authDirectory": "./sessions",
+    "autoStickerReaction": {
+      "enabled": true,
+      "associationType": 11,
+      "onlyBotMessages": true,
+      "stickerSource": "./assets/auto-reaction.webp"
+    }
   }
 }
